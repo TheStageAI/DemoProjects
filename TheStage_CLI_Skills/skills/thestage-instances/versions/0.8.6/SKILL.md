@@ -132,3 +132,6 @@ thestage instance self-hosted connect -sn <name> -u <user>
 
 Use host shells for inspection (`nvidia-smi`, `df -h /mnt/fs/*`, `docker ps`), not to
 run workloads: see `thestage-tasks`.
+
+
+teest123
