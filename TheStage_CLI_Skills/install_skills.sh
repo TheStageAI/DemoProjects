@@ -27,7 +27,7 @@ done
 
 mkdir -p "$DST/.agents/skills" "$DST/.claude/skills"
 for s in "${SKILLS[@]}"; do
-    rsync -a --delete --exclude '__pycache__' "$SRC/$s/" "$DST/.agents/skills/$s/"
+    rsync -a --delete --exclude '__pycache__' --exclude '/versions/' "$SRC/$s/" "$DST/.agents/skills/$s/"   # versions/ is for the CLI, projects get the latest
     link="$DST/.claude/skills/$s"
     if [ -L "$link" ]; then
         rm "$link"
